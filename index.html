@@ -861,75 +861,11 @@ const GAME_FOLDER = "./";
           // 截圖中的所有遊戲檔名清單（已去除 .html 副檔名）
           const RAW_GAME_FILES = [
             // 圖 1
-            "1.5", "1.8", "1.8_WASM", "1.12", "1.12_WASM",
-            "1-on-1-soccer", "1-on-1-tennis", "1v1.lol", "3D-flight-simulator", "3d-free-kick",
-            "8-ball-classic", "10-minutes-till-dawn", "12-mini-battles", "2048", "2048-cupcakes",
-            "9007199254740992", "agar-io-lite", "age-of-war", "age-of-war-2", "ages-of-conflict",
-            "Alpha_1.2.6", "among-us", "angry-birds", "angry-birds-showdown", "angry-birds-space",
-            "awesome-tanks", "awesome-tanks-2", "backrooms", "bacon-may-die", "bad-ice-cream",
-            // 圖 2
-            "bad-ice-cream-2", "bad-ice-cream-3", "bad-parenting", "bad-piggies", "bad-time-simulator",
-            "baldis-basics", "bank-robbery-2", "bank-robbery-3", "baseball-bros", "basketball-legends",
-            "basketball-stars", "basket-bros", "basket-random", "Beta_1.3", "big-ice-tower-tiny-square",
-            "big-neon-tower-tiny-square", "big-tower-tiny-square", "big-tower-tiny-square-2", "bitlife", "bit-planes",
-            "blocky-snakes", "bloons-TD", "bloons-TD-2", "bloons-TD-3", "bloons-TD-4",
-            "bloons-TD-5", "bloxorz", "blumgi-racers", "blumgi-rocket", "bob-the-robber",
-            // 圖 3
-            "bob-the-robber-2", "bob-the-robber-5", "bouncy-motors", "bow-masters", "boxel-rebound",
-            "boxing-random", "breaking-the-bank", "bubble-shooter", "burrito-bison-launcha-libre", "candy-crush",
-            "capybara-clicker", "car-drawing", "car-king-arena", "chaos-faction-2", "chess",
-            "choppy-orc", "circloO", "circloO-2", "clash-of-vikings", "cleanup-io",
-            "cluster-rush", "cookie-clicker", "coreball", "crazy-cars", "crazy-cattle-3D",
-            "crazy-crash-landing", "crazy-motorcycle", "crossy-road", "cut-the-rope", "cut-the-rope-2",
-            // 圖 4
-            "cut-the-rope-holiday-gift", "cut-the-rope-time-travel", "dadish", "dadish-2", "dadish-3",
-            "deadly-descent", "death-chase", "death-run-3D", "demolition-derby-crash-racing", "doodle-jump",
-            "draw-climber", "dreadhead-parkour", "drift-boss", "drift-hunters-pro", "drive-mad",
-            "duck-life", "duck-life-2", "duck-life-3", "duck-life-4", "duck-life-5",
-            "ducklings-io", "eagle-ride", "earn-to-die", "earn-to-die-2", "eggy-car",
-            "elastic-face", "escape-road", "escape-road-2", "escape-road-3", "escaping-the-prison",
-            // 圖 5
-            "eugenes-life", "evil-glitch", "fancy-pants-adventure", "fancy-pants-adventure-2", "fireblob",
-            "fireboy-and-watergirl", "fireboy-and-watergirl-2", "fireboy-and-watergirl-3", "fireboy-and-watergirl-4", "flappy-bird",
-            "fleeing-the-complex", "flood-runner-2", "flood-runner-3", "flood-runner-4", "fnaf",
-            "fnaf-2", "fnaf-3", "fnaf-4", "fnaf-sister-location", "football-bros",
-            "football-legends", "free-rider-3", "friday-night-funkin", "fruit-ninja", "funny-battle",
-            "funny-battle-2", "funny-mad-racing", "funny-shooter-2", "geometry-dash", "geometry-dash-lite",
-            // 圖 6
-            "geometry-vibes", "getaway-shootout", "get-on-top", "gladi-hoppers", "google-baseball",
-            "google-dino", "granny", "granny-2", "guess-their-answer", "hanger-2",
-            "happy-wheels", "helix-jump", "highway-traffic", "hill-climb-racing-lite", "hole-io",
-            "house-of-hazards", "hover-racer-drive", "ice-dodo", "idle-breakout", "idle-dice",
-            "Indev", "infiltrating-the-airship", "iron-snout", "jacksmith", "jetpack-joyride",
-            "johnny-trigger", "jumping-shell", "karate-bros", "kart-bros", "kittytoy",
-            // 圖 7
-            "learn-to-fly", "learn-to-fly-2", "learn-to-fly-3", "learn-to-fly-idle", "level-devil",
-            "little-alchemy-2", "madalin-stunt-cars-2", "madness-project-nexus", "melon-playground", "merge-round-racers",
-            "minesweeper", "monkey-mart", "monster-tracks", "motherload", "moto-x3m",
-            "moto-x3m-2", "moto-x3m-3", "moto-x3m-pool-party", "moto-x3m-spooky-land", "moto-x3m-winter",
-            "murder", "noob-miner", "openTTD", "opposite-day", "ovo",
-            "ovo-2", "ovo-3-dimensions", "pac-man", "papas-bakeria", "papas-burgeria",
-            // 圖 8
-            "papas-cheeseria", "papas-cupcakeria", "papas-donuteria", "papas-freezeria", "papas-hot-doggeria",
-            "papas-pancakeria", "papas-pastaria", "papas-pizzeria", "papas-scooperia", "papas-sushiria",
-            "papas-taco-mia", "papas-wingeria", "paper-io-2", "parking-fury", "parking-fury-2",
-            "parking-fury-3", "picos-school", "ping-pong-chaos", "pixel-speedrun", "plants-vs-zombies",
-            "plonky", "polytrack", "poor-bunny", "pou", "ragdoll-archers",
-            "ragdoll-hit", "ragdoll-soccer", "red-ball-4-vol-1", "red-ball-4-vol-2", "red-ball-4-vol-3",
-            // 圖 9
-            "retro-bowl", "retro-bowl-college", "retro-highway", "retro-ping-pong", "riddle-school",
-            "riddle-school-2", "riddle-school-3", "riddle-school-4", "riddle-school-5", "riddle-transfer",
-            "riddle-transfer-2", "rocket-soccer-derby", "rooftop-run", "rooftop-snipers", "rooftop-snipers-2",
-            "run", "run-2", "run-3", "sandbox-city", "sand-game",
-            "short-life", "six-cats-under", "slope", "slope-2-player", "slope-3",
-            "slow-roads", "sm-63", "sm-64", "snail-bob", "snail-bob-2",
-            // 圖 10
-            "snail-bob-3", "snail-bob-4", "snail-bob-5", "snail-bob-6", "snail-bob-7",
-            "snail-bob-8", "snowball-io", "snow-rider", "snow-road", "soccer-bros",
-            "soccer-random", "spacebar-clicker", "space-is-key", "space-is-key-2", "space-waves",
-            "speed-stars", "sprunki", "stack", "stacktris", "state-io",
-            "stealing-the-diamond", "stick-archers-battle", "stick-fighter", "stickman-hook", "stick-merge",
-            "subway-surfers-beijing", "subway-surfers-havana", "subway-surfers-san-francisco", "super-bike-the-champion", "superhot"
+            "1.5",
+            "bad-ice-cream",
+            "bad-ice-cream-2",
+            "bad-ice-cream-3",
+            "happy-wheels"
           ];
 
           // 精選推薦的 5 款熱門遊戲
